@@ -22,3 +22,9 @@ pub mod util;
 pub const MODID: &str = "showmeyourskin";
 
 pub mod runtime_splice_check;
+
+#[derive(Default)]
+struct Mod;
+
+#[mod_api::horizon_mod]
+impl mod_api::Hooks for Mod {}

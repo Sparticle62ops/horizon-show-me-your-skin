@@ -1,0 +1,44 @@
+{
+  "combatCooldown": 16.0,
+  "fadeOutTime": 2.0,
+  "global": {
+    "chest": {
+      "base": true,
+      "glint": true,
+      "trim": true
+    },
+    "elytra": {
+      "base": true,
+      "glint": true
+    },
+    "feet": {
+      "base": true,
+      "glint": true,
+      "trim": true
+    },
+    "forceElytraWhenFlying": true,
+    "hat": {
+      "base": true,
+      "glint": true
+    },
+    "head": {
+      "base": true,
+      "glint": true,
+      "trim": true
+    },
+    "legs": {
+      "base": true,
+      "glint": true,
+      "trim": true
+    },
+    "shield": {
+      "base": true,
+      "glint": true
+    },
+    "showInCombat": true,
+    "showNameTag": true
+  },
+  "globalEnabled": true,
+  "overrides": {},
+  "overridesEnabledInServerMode": false
+}
